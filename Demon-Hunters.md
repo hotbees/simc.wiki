@@ -7,13 +7,13 @@ _This section is a part of the [TCI](TextualConfigurationInterface) reference._
 
 ## Options
 
-- **initial_fury** (default: 0, min: 0, max: 120): Amount of fury the demon hunter is initialized with.
+- **initial_fury** (0–120, default: 0): Amount of fury the demon hunter is initialized with.
 - **target_reach** (default: -1.0): Override for target's hitbox size, relevant for Fel Rush and Vengeful Retreat. -1.0 uses default SimC value.
-- **movement_direction_factor** (default: 1.8, min: 1.0, max: 2.0): Relative directionality for movement events, 1.0 being directly away and 2.0 being perpendicular.
-- **soul_fragment_movement_consume_chance** (default: 0.85, min: 0, max: 1): Chance of souls to be incidentally picked up on any movement ability due to being in pickup range.
-- **fodder_to_the_flame_initiative_chance** (default: 0.85, min: 0, max: 1): Chance to proc initiative off of the fodder demon (ie. not get damaged by it first).
-- **fodder_to_the_flame_kill_seconds** (default: 4, min: 0, max: 10): Time in seconds for the demon spawned by Fodder to the Flame to die.
-- **darkglare_boon_cdr_high_roll_seconds** (default: 18, min: 6, max: 24) - How many seconds of CDR from Darkglare Boon is considered a high roll.
+- **movement_direction_factor** (1.0–2.0, default: 1.8): Relative directionality for movement events, 1.0 being directly away and 2.0 being perpendicular.
+- **soul_fragment_movement_consume_chance** (0.0–1.0, default: 0.85): Chance of souls to be incidentally picked up on any movement ability due to being in pickup range.
+- **fodder_to_the_flame_initiative_chance** (0.0–1.0, default: 0.85): Chance to proc initiative off of the fodder demon (ie. not get damaged by it first).
+- **fodder_to_the_flame_kill_seconds** (0–10, default: 4): Time in seconds for the demon spawned by Fodder to the Flame to die.
+- **darkglare_boon_cdr_high_roll_seconds** (6–24, default: 18): How many seconds of CDR from Darkglare Boon is considered a high roll.
 
 ## Expressions
 

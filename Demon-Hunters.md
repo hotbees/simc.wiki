@@ -33,6 +33,7 @@ All soul fragment expressions can be modified via filters in the form `soul_frag
 
 ## Action Options
 
+* **metamorphosis,landing_distance=x**: How far away from the target to land with Havoc's Metamorphosis. Valid range: 0–40.
 * **pick_up_fragment,type=x**: The type of soul fragment to be picked up. Valid options: *greater*, *lesser*, *demon*, *all* or *any*. Default: *all*
 * **pick_up_fragment,mode=x**: The mode that determines which fragments should be prioritized. Valid options: *closest* or *nearest* or *close* or *near*, *newest* or *new*, *oldest* or *old*. Default: *oldest*
 

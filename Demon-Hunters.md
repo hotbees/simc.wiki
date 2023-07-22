@@ -54,6 +54,7 @@ All soul fragment expressions can be modified via filters in the form `soul_frag
 * **relentless_pursuit**: The Hunt's cooldown was reduced due to an enemy dying with the DoT active.
 
 ### Havoc
+
 * **demonic_appetite**: A soul fragment was spawned by a Demonic Appetite proc. 
 * **demons_bite_in_meta**: Demon's Bite was used during Metamorphosis. This is intended to be used as a optimization metric for APL fury pooling logic.
 * **chaos_strike_in_essence_break**: Chaos Strike was used during Essence Break.
@@ -67,6 +68,7 @@ All soul fragment expressions can be modified via filters in the form `soul_frag
 * **eye_beam_canceled**: Eye Beam was canceled early.
 
 ### Vengeance
+
 * **soul_fragment_expire**: A soul fragment expired without being consumed. 
 * **soul_fragment_overflow**: A soul fragment was spawned while the player was already at the maximum number of soul fragments of that type.
 * **soul_fragment_from_shear**: A soul fragment was spawned from Shear.
